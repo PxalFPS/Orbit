@@ -14,7 +14,9 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 
 ## What it does
 
-- **Bookmarks bar.** Drag to reorder, put folders inside folders, right-click to edit. It hides when it's empty.
+- **Backgrounds.** Keep Yuna, pick one of ten colours, or use your own picture. The stars and motion work on the colours too.
+- **Search suggestions.** The search box shows your recent searches and sites as you type. The list is made on your PC, and InPrivate tabs don't have it.
+- **Bookmarks bar.** Drag to reorder, put folders inside folders, right-click to edit. Leave a name blank to show only the website's logo.
 - **Chrome extensions.** Open one in the Chrome Web Store and select **Add to Orbit**. You see what it can access before you add it.
 - **Password manager.** Passwords are encrypted on your PC and tied to the exact website. Orbit never fills one in until you choose it.
 - **InPrivate tabs.** They stay out of your history, session and recently closed tabs.
@@ -30,11 +32,12 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 1. [Download Orbit-Setup.exe](https://github.com/PxalFPS/Orbit/releases/latest/download/Orbit-Setup.exe) and open it.
 2. Orbit isn't code signed yet, so Windows may say **Windows protected your PC**. Select **More info**, then **Run anyway**.
 3. Press **Install**. Orbit is then in your Start menu.
+4. If you left **Make Orbit my default browser** on, Windows opens a page where you confirm it. On Windows 11, select **Set default**. Windows doesn't let any browser do this by itself.
 
 Orbit tells you when there's a new version. If you have 0.1.0, download the newest installer once and open it to update. To remove Orbit, use **Settings → Apps** in Windows.
 
 <p align="center">
-  <img src="images/installer.png" width="640" alt="The Orbit installer, with a desktop shortcut switch and an import choice">
+  <img src="images/installer.png" width="640" alt="The Orbit installer, with switches for a desktop shortcut and the default browser, and an import choice">
 </p>
 
 <details>
@@ -46,10 +49,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.4.0 should show:
+Version 0.5.0 should show:
 
 ```
-50caff2172ebc59daa711064c0dcfac34a24e4a568fc91afe84d290f67fa0473
+47bf94739f0cc91fa460aa1e44b9adb40e1e6ba88edd9eba9f595b32c12b34e3
 ```
 
 </details>
