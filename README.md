@@ -55,10 +55,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.6.2 should show:
+Version 0.6.3 should show:
 
 ```
-da1eeb3c374e58715c5dcd5c3a4a40d2e90955c222929753c8da5444a2e2c671
+7ce1696ed88a7c19d64a4ffcc12902f670924e12b29bb0a4be2ec164e393bf76
 ```
 
 </details>
