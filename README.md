@@ -22,6 +22,7 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 - **Import from Brave or Chrome.** Brings your bookmarks, search engine and start-up choice. Never history, cookies or passwords.
 - **Quiet tabs.** Tabs you haven't used for five minutes go to sleep.
 - **Local data.** Bookmarks, history and settings stay on your PC.
+- **Update messages.** Once a day, Orbit asks GitHub for the newest version. You choose when to update, and you can turn the check off in Settings.
 
 ## Install
 
@@ -29,7 +30,7 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 2. Orbit isn't code signed yet, so Windows may say **Windows protected your PC**. Select **More info**, then **Run anyway**.
 3. Press **Install**. Orbit is then in your Start menu.
 
-To update, run the newest installer. To remove Orbit, use **Settings → Apps** in Windows.
+Orbit tells you when there's a new version. If you have 0.1.0, download the newest installer once and open it to update. To remove Orbit, use **Settings → Apps** in Windows.
 
 <p align="center">
   <img src="images/installer.png" width="640" alt="The Orbit installer, with a desktop shortcut switch and an import choice">
@@ -44,10 +45,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.1.0 should show:
+Version 0.2.0 should show:
 
 ```
-7cbe01d853b48f17d47d707f4165ecee9b72813cb6c42bb4a8f88343f7d3f78c
+345b0de137016a322ad8f183f00e1a59b4f5a92667274031cc3e831b62bd316f
 ```
 
 </details>
