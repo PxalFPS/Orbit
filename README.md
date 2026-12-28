@@ -1,0 +1,71 @@
+<p align="center">
+  <img src="images/banner.png" alt="Orbit, a Rust browser for Windows">
+</p>
+
+<p align="center">
+  <a href="https://github.com/PxalFPS/Orbit/releases/latest/download/Orbit-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-F4F4F6?style=for-the-badge" height="42" alt="Download Orbit for Windows"></a>
+</p>
+
+<p align="center">Windows 10 (1809 or newer) and Windows 11, 64-bit · under 3 MB · no administrator rights needed</p>
+
+![Orbit's New Tab page, with Yuna, a search box and shortcuts](images/new-tab.png)
+
+Orbit is a small, dark web browser. Its window, tabs and menus are written in Rust and drawn straight by Windows, so there's no web page pretending to be an app. Websites run in Microsoft Edge WebView2, which only starts when you open one.
+
+## What it does
+
+- **Bookmarks bar.** Drag to reorder, make folders, right-click to edit. It hides when it's empty.
+- **Chrome extensions.** Open one in the Chrome Web Store and select **Add to Orbit**. You see what it can access before you add it.
+- **Password manager.** Passwords are encrypted on your PC and tied to the exact website. Orbit never fills one in until you choose it.
+- **InPrivate tabs.** They stay out of your history, session and recently closed tabs.
+- **Dark mode.** On from the start, for websites that support it.
+- **Import from Brave or Chrome.** Brings your bookmarks, search engine and start-up choice. Never history, cookies or passwords.
+- **Quiet tabs.** Tabs you haven't used for five minutes go to sleep.
+- **Local data.** Bookmarks, history and settings stay on your PC.
+
+## Install
+
+1. [Download Orbit-Setup.exe](https://github.com/PxalFPS/Orbit/releases/latest/download/Orbit-Setup.exe) and open it.
+2. Orbit isn't code signed yet, so Windows may say **Windows protected your PC**. Select **More info**, then **Run anyway**.
+3. Press **Install**. Orbit is then in your Start menu.
+
+To update, run the newest installer. To remove Orbit, use **Settings → Apps** in Windows.
+
+<p align="center">
+  <img src="images/installer.png" width="640" alt="The Orbit installer, with a desktop shortcut switch and an import choice">
+</p>
+
+<details>
+<summary>Check your download</summary>
+
+Run this in PowerShell from the folder with the file:
+
+```powershell
+Get-FileHash .\Orbit-Setup.exe
+```
+
+Version 0.1.0 should show:
+
+```
+7cbe01d853b48f17d47d707f4165ecee9b72813cb6c42bb4a8f88343f7d3f78c
+```
+
+</details>
+
+## Good to know
+
+- This is an early version. It has been tested on Windows 11. It's built for Windows 10 too, but hasn't been tried on one yet.
+- Older "Manifest V2" extensions don't work, and some others may not either.
+- If your PC doesn't have WebView2, the installer downloads it from Microsoft.
+
+![Orbit's settings](images/settings.png)
+
+Found a problem? [Open an issue](https://github.com/PxalFPS/Orbit/issues) and say which version of Windows you use.
+
+![Yuna, Orbit's character, in black and white](images/yuna.png)
+
+## Licence
+
+Copyright © 2026 PxalFPS. All rights reserved. You're welcome to install and use Orbit for free. The source code isn't public, and you may not copy, change, sell or re-upload Orbit or its artwork without permission. See [LICENSE.md](LICENSE.md).
+
+Orbit isn't affiliated with Google, Brave or Microsoft.
