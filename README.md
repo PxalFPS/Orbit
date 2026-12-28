@@ -21,6 +21,7 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 ## What it does
 
 - **Orbit Shield.** Blocks ads on websites, YouTube included. Click the shield beside the address box to see the count, switch between Balanced, Strict and Off, pause it, or turn it off for one site. CAPTCHAs and other human checks are left alone.
+- **Clear your history.** Clear the last 24 hours, or turn on **Clear history on exit** to delete all of it each time you close Orbit. Cookies, cached files and download history are separate choices.
 - **Backgrounds.** Keep Yuna, pick one of ten colours, or use your own picture. The stars and motion work on the colours too.
 - **Search suggestions.** The search box shows your recent searches and sites as you type. The list is made on your PC, and InPrivate tabs don't have it.
 - **Bookmarks bar.** Drag to reorder, put folders inside folders, right-click to edit. Leave a name blank to show only the website's logo.
@@ -56,10 +57,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.7.0 should show:
+Version 0.8.0 should show:
 
 ```
-87ed7eefb827cb2806b349cd07d332a943585766dc2204b3cd91acb1a1cb2a90
+7bdcf97883ec837a4ff15f6fbc49dea7a5c9e1cc414decfd39fd47c4dfe212d3
 ```
 
 </details>
@@ -68,6 +69,7 @@ Version 0.7.0 should show:
 
 - This is an early version. It has been tested on Windows 11. It's built for Windows 10 too, but hasn't been tried on one yet.
 - Orbit Shield can't remove every ad. Ads that Twitch or Kick build into the stream still show, and YouTube may take longer to start a video. If a site misbehaves, pause the shield there.
+- Clearing history works on your PC only. It can't erase backups, memory dumps, or records kept by websites and other companies.
 - Older "Manifest V2" extensions don't work, and some others may not either.
 - If your PC doesn't have WebView2, the installer downloads it from Microsoft.
 
