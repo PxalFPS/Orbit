@@ -6,7 +6,7 @@
   <a href="https://github.com/PxalFPS/Orbit/releases/latest/download/Orbit-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-F4F4F6?style=for-the-badge" height="42" alt="Download Orbit for Windows"></a>
 </p>
 
-<p align="center">Windows 10 (1809 or newer) and Windows 11, 64-bit · under 3 MB · no administrator rights needed</p>
+<p align="center">Windows 10 (1809 or newer) and Windows 11, 64-bit · about 5 MB · no administrator rights needed</p>
 
 <p align="center">
   <a href="https://github.com/PxalFPS/Orbit/releases/download/v0.6.1/Orbit-launch-4K60.mp4"><img src="images/launch.webp" width="960" alt="Orbit's launch video: the logo, the browser window, typing a search, scrolling a page and changing the background"></a>
@@ -20,6 +20,7 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 
 ## What it does
 
+- **Orbit Shield.** Blocks ads on websites, YouTube included. Click the shield beside the address box to see the count, switch between Balanced, Strict and Off, pause it, or turn it off for one site. CAPTCHAs and other human checks are left alone.
 - **Backgrounds.** Keep Yuna, pick one of ten colours, or use your own picture. The stars and motion work on the colours too.
 - **Search suggestions.** The search box shows your recent searches and sites as you type. The list is made on your PC, and InPrivate tabs don't have it.
 - **Bookmarks bar.** Drag to reorder, put folders inside folders, right-click to edit. Leave a name blank to show only the website's logo.
@@ -55,10 +56,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.6.3 should show:
+Version 0.7.0 should show:
 
 ```
-7ce1696ed88a7c19d64a4ffcc12902f670924e12b29bb0a4be2ec164e393bf76
+87ed7eefb827cb2806b349cd07d332a943585766dc2204b3cd91acb1a1cb2a90
 ```
 
 </details>
@@ -66,6 +67,7 @@ Version 0.6.3 should show:
 ## Good to know
 
 - This is an early version. It has been tested on Windows 11. It's built for Windows 10 too, but hasn't been tried on one yet.
+- Orbit Shield can't remove every ad. Ads that Twitch or Kick build into the stream still show, and YouTube may take longer to start a video. If a site misbehaves, pause the shield there.
 - Older "Manifest V2" extensions don't work, and some others may not either.
 - If your PC doesn't have WebView2, the installer downloads it from Microsoft.
 
