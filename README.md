@@ -19,6 +19,7 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 - **Password manager.** Passwords are encrypted on your PC and tied to the exact website. Orbit never fills one in until you choose it.
 - **InPrivate tabs.** They stay out of your history, session and recently closed tabs.
 - **Dark mode.** On from the start, for websites that support it.
+- **Graphics acceleration.** On from the start. If websites flicker or look wrong, turn it off in Settings and Orbit relaunches with your tabs.
 - **Import from Brave or Chrome.** Brings your bookmarks, search engine and start-up choice. Never history, cookies or passwords.
 - **Quiet tabs.** Tabs you haven't used for five minutes go to sleep.
 - **Local data.** Bookmarks, history and settings stay on your PC.
@@ -45,10 +46,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.3.0 should show:
+Version 0.4.0 should show:
 
 ```
-de9e7dc98f1fc74500f157e1ecaa4156c98303bcef76db7150a0abe1ff87f7f5
+50caff2172ebc59daa711064c0dcfac34a24e4a568fc91afe84d290f67fa0473
 ```
 
 </details>
