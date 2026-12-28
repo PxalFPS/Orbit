@@ -8,6 +8,12 @@
 
 <p align="center">Windows 10 (1809 or newer) and Windows 11, 64-bit · under 3 MB · no administrator rights needed</p>
 
+<p align="center">
+  <a href="https://github.com/PxalFPS/Orbit/releases/download/v0.6.1/Orbit-launch-4K60.mp4"><img src="images/launch.webp" width="960" alt="Orbit's launch video: the logo, the browser window, typing a search, scrolling a page and changing the background"></a>
+</p>
+
+<p align="center"><a href="https://github.com/PxalFPS/Orbit/releases/download/v0.6.1/Orbit-launch-4K60.mp4">Download the launch video in 4K, with sound</a> (20 seconds, 54 MB)</p>
+
 ![Orbit's New Tab page, with Yuna, a search box and shortcuts](images/new-tab.png)
 
 Orbit is a small, dark web browser. Its window, tabs and menus are written in Rust and drawn straight by Windows, so there's no web page pretending to be an app. Websites run in Microsoft Edge WebView2, which only starts when you open one.
