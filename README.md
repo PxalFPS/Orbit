@@ -23,16 +23,17 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 - **Orbit Shield.** Blocks ads on websites, YouTube included. Click the shield beside the address box to see the count, switch between Balanced, Strict and Off, pause it, or turn it off for one site. CAPTCHAs and other human checks are left alone.
 - **Clear your history.** Clear the last 24 hours, or turn on **Clear history on exit** to delete all of it each time you close Orbit. Cookies, cached files and download history are separate choices.
 - **Backgrounds.** Keep Yuna, pick one of ten colours, or use your own picture. The stars and motion work on the colours too.
-- **Search suggestions.** The search box shows your recent searches and sites as you type. The list is made on your PC, and InPrivate tabs don't have it.
+- **Search suggestions.** The search box shows your recent searches and sites as you type. The list is made on your PC, and private tabs don't have it.
 - **Bookmarks bar.** Drag to reorder, put folders inside folders, right-click to edit. Leave a name blank to show only the website's logo.
 - **Chrome extensions.** Open one in the Chrome Web Store and select **Add to Orbit**. You see what it can access before you add it.
 - **Password manager.** Passwords are encrypted on your PC and tied to the exact website. Click a login box and your saved logins for that site are listed under it. Orbit never fills one in until you choose it.
 - **Links to other apps.** Click a link for an app such as Discord on a secure website, and Orbit asks before opening it. Links you didn't click are blocked.
-- **InPrivate tabs.** They stay out of your history, session and recently closed tabs.
+- **Private tabs.** They stay out of your history, session and recently closed tabs.
 - **Dark mode.** On from the start, for websites that support it.
 - **Graphics acceleration.** On from the start. If websites flicker or look wrong, turn it off in Settings and Orbit relaunches with your tabs.
 - **Import from Brave or Chrome.** Brings your bookmarks, search engine and start-up choice. Never history, cookies or passwords.
-- **Quiet tabs.** Tabs you haven't used for five minutes go to sleep.
+- **Memory Saver.** Tabs you haven't used for a few minutes are unloaded to free memory, and open again where you left them. Tabs that are playing something, on a call, downloading or holding text you typed are left alone. Choose how eager it is in Settings, or keep a site awake.
+- **Page tools.** Zoom, which Orbit remembers for each site, find in page, print and full screen are in the menu.
 - **Local data.** Bookmarks, history and settings stay on your PC.
 - **Automatic updates.** Orbit downloads new versions from GitHub by itself. Press **Update** beside Downloads when it appears, or the update installs when you close Orbit. You can turn this off in Settings.
 
@@ -58,10 +59,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.8.4 should show:
+Version 0.8.5 should show:
 
 ```
-025ae79b180405c2c6bcd616cba9c8907a1404b844dc47f23a8aca4644f0fddc
+6eddb59370f7a653f3511452adda0055d30ee2032e0796fc7f1805fb6a06ddf7
 ```
 
 </details>
