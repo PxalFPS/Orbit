@@ -29,7 +29,8 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 - **Google AI Mode.** The star in the search box asks Google's AI Mode, in the countries where Google offers it. You can turn it off.
 - **Bookmarks bar.** Drag to reorder, put folders inside folders, right-click to edit. Leave a name blank to show only the website's logo.
 - **Chrome extensions.** Open one in the Chrome Web Store and select **Add to Orbit**. You see what it can access before you add it.
-- **Password manager.** Passwords are encrypted on your PC and tied to the exact website. Click a login box and your saved logins for that site are listed under it. Orbit never fills one in until you choose it.
+- **Password manager.** Passwords are encrypted on your PC and tied to their website. Orbit offers to save a login once it has worked, and to update it when the password changes. Click a login box and your saved logins for that site are listed under it. Orbit never fills one in until you choose it.
+- **Site permissions.** Allow or block things like your camera, location, notifications and pop-ups once, and Orbit remembers it for that site. Click the icon at the start of the address to change or reset them, or see every site in Settings.
 - **Links to other apps.** Click a link for an app such as Discord on a secure website, and Orbit asks before opening it. Links you didn't click are blocked.
 - **Private tabs.** They stay out of your history, session and recently closed tabs.
 - **Dark mode.** On from the start, for websites that support it.
@@ -62,10 +63,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.8.8 should show:
+Version 0.8.9 should show:
 
 ```
-0eed83aefa72712d84b91c6c5c8c1df7e696779ce910786dfd3eaf83fea40455
+8c571f5326af2b52acb56cc687a1aa35b5bb984e520d724722a65366aead7bf9
 ```
 
 </details>
