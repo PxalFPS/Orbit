@@ -24,6 +24,7 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 - **Clear your history.** Clear the last 24 hours, or turn on **Clear history on exit** to delete all of it each time you close Orbit. Cookies, cached files and download history are separate choices.
 - **Backgrounds.** Keep Yuna, pick one of ten colours, or use your own picture. The stars and motion work on the colours too.
 - **Search suggestions.** The search box shows your recent searches and sites as you type. The list is made on your PC, and private tabs don't have it.
+- **Draggable tabs.** Drag a tab along the bar to move it, or out of it to give it a window of its own. Drop it on another window's tabs to join them. The page keeps running.
 - **Bookmarks bar.** Drag to reorder, put folders inside folders, right-click to edit. Leave a name blank to show only the website's logo.
 - **Chrome extensions.** Open one in the Chrome Web Store and select **Add to Orbit**. You see what it can access before you add it.
 - **Password manager.** Passwords are encrypted on your PC and tied to the exact website. Click a login box and your saved logins for that site are listed under it. Orbit never fills one in until you choose it.
@@ -59,10 +60,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.8.5 should show:
+Version 0.8.6 should show:
 
 ```
-6eddb59370f7a653f3511452adda0055d30ee2032e0796fc7f1805fb6a06ddf7
+ca22ca778d6066573462c1687114c7062184e3bf3eb48f40b290b3d25500e991
 ```
 
 </details>
