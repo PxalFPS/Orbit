@@ -27,6 +27,7 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 - **Bookmarks bar.** Drag to reorder, put folders inside folders, right-click to edit. Leave a name blank to show only the website's logo.
 - **Chrome extensions.** Open one in the Chrome Web Store and select **Add to Orbit**. You see what it can access before you add it.
 - **Password manager.** Passwords are encrypted on your PC and tied to the exact website. Click a login box and your saved logins for that site are listed under it. Orbit never fills one in until you choose it.
+- **Links to other apps.** Click a link for an app such as Discord on a secure website, and Orbit asks before opening it. Links you didn't click are blocked.
 - **InPrivate tabs.** They stay out of your history, session and recently closed tabs.
 - **Dark mode.** On from the start, for websites that support it.
 - **Graphics acceleration.** On from the start. If websites flicker or look wrong, turn it off in Settings and Orbit relaunches with your tabs.
@@ -57,10 +58,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.8.2 should show:
+Version 0.8.3 should show:
 
 ```
-10d1f84fb0d8f47cd9dd5ff7e3227dda31f8d06465fe1354c8fdfd951c0710aa
+c43894345afff967b378775be3e113f77b32c8b4922f99f8b69c4acfacb7b625
 ```
 
 </details>
@@ -68,7 +69,7 @@ Version 0.8.2 should show:
 ## Good to know
 
 - This is an early version. It has been tested on Windows 11. It's built for Windows 10 too, but hasn't been tried on one yet.
-- Orbit Shield can't remove every ad. Ads that Twitch or Kick build into the stream still show, and YouTube may take longer to start a video. If a site misbehaves, pause the shield there.
+- Orbit Shield can't remove every ad. Orbit avoids many of the ads built into Twitch streams, but ad breaks a channel runs for everyone still show, and so do Kick's. YouTube may take longer to start a video. If a site misbehaves, pause the shield there.
 - Clearing history works on your PC only. It can't erase backups, memory dumps, or records kept by websites and other companies.
 - Older "Manifest V2" extensions don't work, and some others may not either.
 - If your PC doesn't have WebView2, the installer downloads it from Microsoft.
