@@ -36,7 +36,7 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 - **Dark mode.** On from the start, for websites that support it.
 - **Graphics acceleration.** On from the start. If websites flicker or look wrong, turn it off in Settings and Orbit relaunches with your tabs.
 - **Import from Brave or Chrome.** Brings your bookmarks, search engine and start-up choice. Never history, cookies or passwords.
-- **Memory Saver.** Tabs you haven't used for a few minutes are unloaded to free memory, and open again where you left them. Tabs that are playing something, on a call, downloading or holding text you typed are left alone. Choose how eager it is in Settings, or keep a site awake.
+- **Memory Saver.** Tabs you haven't used for a few minutes are unloaded to free memory, and open again where you left them. Tabs that are playing something, on a call, downloading or holding text you typed are left alone. Choose how eager it is in Settings, or keep a site awake. Unloading tabs doesn't sign you out.
 - **Page tools.** Zoom, which Orbit remembers for each site, find in page, print and full screen are in the menu.
 - **Local data.** Bookmarks, history and settings stay on your PC.
 - **Automatic updates.** Orbit downloads new versions from GitHub by itself. Press **Update** beside Downloads when it appears, or the update installs when you close Orbit. You can turn this off in Settings.
@@ -63,10 +63,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.8.9 should show:
+Version 0.8.10 should show:
 
 ```
-8c571f5326af2b52acb56cc687a1aa35b5bb984e520d724722a65366aead7bf9
+3d0ce43d6c866707fe68988add3014108b26211facc1585e5f456647a7cd0d1f
 ```
 
 </details>
