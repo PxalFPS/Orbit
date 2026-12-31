@@ -35,7 +35,7 @@ Orbit is a small, dark web browser. Its window, tabs and menus are written in Ru
 - **Private tabs.** They stay out of your history, session and recently closed tabs.
 - **Dark mode.** On from the start, for websites that support it.
 - **Graphics acceleration.** On from the start. If websites flicker or look wrong, turn it off in Settings and Orbit relaunches with your tabs.
-- **Import from Brave or Chrome.** Brings your bookmarks, search engine and start-up choice. Never history, cookies or passwords.
+- **Import from Brave, Chrome, Edge or Firefox.** Brings your bookmarks, search engine and start-up choice. If the browser has several profiles, you pick one. Never history, cookies or passwords.
 - **Memory Saver.** Tabs you haven't used for a few minutes are unloaded to free memory, and open again where you left them. Tabs that are playing something, on a call, downloading or holding text you typed are left alone. Choose how eager it is in Settings, or keep a site awake. Unloading tabs doesn't sign you out.
 - **Page tools.** Zoom, which Orbit remembers for each site, find in page, print and full screen are in the menu.
 - **Local data.** Bookmarks, history and settings stay on your PC.
@@ -63,10 +63,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Orbit-Setup.exe
 ```
 
-Version 0.8.10 should show:
+Version 0.8.11 should show:
 
 ```
-3d0ce43d6c866707fe68988add3014108b26211facc1585e5f456647a7cd0d1f
+15081632c41ecf2ea17bd144f9b1e576e7c4999eff6b7bbe285b99a03ad513ae
 ```
 
 </details>
@@ -81,6 +81,8 @@ Version 0.8.10 should show:
 
 ![Orbit's settings](images/settings.png)
 
+If YouTube or Google keeps signing you out, turn on **Record sign-in problems** in **Privacy and security**. For a day, Orbit notes on your PC which sign-in cookies appear, go missing or aren't sent. It notes their names, never what they hold, and sends nothing anywhere.
+
 Found a problem? [Open an issue](https://github.com/PxalFPS/Orbit/issues) and say which version of Windows you use.
 
 ![Yuna, Orbit's character, in black and white](images/yuna.png)
@@ -89,4 +91,4 @@ Found a problem? [Open an issue](https://github.com/PxalFPS/Orbit/issues) and sa
 
 Copyright © 2026 PxalFPS. All rights reserved. You're welcome to install and use Orbit for free. The source code isn't public, and you may not copy, change, sell or re-upload Orbit or its artwork without permission. See [LICENSE.md](LICENSE.md).
 
-Orbit isn't affiliated with Google, Brave or Microsoft.
+Orbit isn't affiliated with Google, Brave, Microsoft or Mozilla.
